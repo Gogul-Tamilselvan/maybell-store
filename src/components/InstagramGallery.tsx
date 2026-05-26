@@ -1,0 +1,32 @@
+import g1 from "@/assets/collection-mehendi.jpg";
+import g2 from "@/assets/collection-sangeet.jpg";
+import g3 from "@/assets/collection-evening.jpg";
+import g4 from "@/assets/cat-anarkali.jpg";
+import g5 from "@/assets/cat-saree.jpg";
+import g6 from "@/assets/editorial-pastel.jpg";
+import g7 from "@/assets/editorial-indie.jpg";
+
+const tiles = [g1, g2, g3, g4, g5, g6, g7];
+
+export function InstagramGallery() {
+  return (
+    <section className="bg-[var(--ivory)] py-16 lg:py-20">
+      <div className="max-w-7xl mx-auto px-4 lg:px-8">
+        <div className="text-center mb-10">
+          <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">Follow Our Story</p>
+          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">@maybell_india</h2>
+        </div>
+        <div className="flex gap-3 lg:gap-4 overflow-x-auto scroll-hide pb-3">
+          {tiles.map((t, i) => (
+            <a key={i} href="#" className="relative flex-shrink-0 w-56 h-72 lg:w-64 lg:h-80 overflow-hidden group">
+              <img src={t} alt="" loading="lazy" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div className="absolute inset-0 bg-[var(--maroon-deep)]/0 group-hover:bg-[var(--maroon-deep)]/40 transition-all grid place-items-center">
+                <span className="opacity-0 group-hover:opacity-100 text-[var(--ivory)] font-serif-elegant italic">View Reel →</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
