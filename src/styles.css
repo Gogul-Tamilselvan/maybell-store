@@ -4,6 +4,8 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap");
+
 /*
  * Design system definition.
  *
@@ -59,29 +61,43 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-maroon: var(--maroon);
+  --color-maroon-deep: var(--maroon-deep);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-ivory: var(--ivory);
+  --color-cream: var(--cream);
+  --color-mustard: var(--mustard);
+  --color-magenta: var(--magenta);
+  --color-peacock: var(--peacock);
+  --color-purple-royal: var(--purple-royal);
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-body: "Lora", serif;
 }
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --background: oklch(0.984 0.012 80);
+  --foreground: oklch(0.22 0.04 30);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.22 0.04 30);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.22 0.04 30);
+  --primary: oklch(0.36 0.13 18);
+  --primary-foreground: oklch(0.98 0.012 80);
+  --secondary: oklch(0.95 0.03 75);
+  --secondary-foreground: oklch(0.3 0.08 25);
+  --muted: oklch(0.94 0.02 75);
+  --muted-foreground: oklch(0.45 0.04 35);
+  --accent: oklch(0.72 0.12 75);
+  --accent-foreground: oklch(0.22 0.04 30);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(0.88 0.025 75);
+  --input: oklch(0.88 0.025 75);
+  --ring: oklch(0.72 0.12 75);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -95,6 +111,16 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
+  --maroon: oklch(0.36 0.13 18);
+  --maroon-deep: oklch(0.26 0.11 18);
+  --gold: oklch(0.72 0.12 75);
+  --gold-soft: oklch(0.85 0.09 80);
+  --ivory: oklch(0.984 0.012 80);
+  --cream: oklch(0.95 0.03 75);
+  --mustard: oklch(0.72 0.16 70);
+  --magenta: oklch(0.42 0.18 0);
+  --peacock: oklch(0.45 0.08 200);
+  --purple-royal: oklch(0.32 0.13 330);
 }
 
 .dark {
@@ -140,5 +166,51 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
   }
+
+  h1, h2, h3, h4, .font-display { font-family: var(--font-display); }
+  .font-serif-elegant { font-family: var(--font-serif); }
+  .font-body-elegant { font-family: var(--font-body); }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .bg-paisley {
+    background-color: var(--ivory);
+    background-image:
+      radial-gradient(circle at 20% 30%, oklch(0.72 0.12 75 / 0.06) 0, transparent 40%),
+      radial-gradient(circle at 80% 70%, oklch(0.36 0.13 18 / 0.05) 0, transparent 45%);
+  }
+  .gold-gradient {
+    background: linear-gradient(135deg, oklch(0.72 0.12 75) 0%, oklch(0.85 0.09 80) 50%, oklch(0.72 0.12 75) 100%);
+  }
+  .text-gold-gradient {
+    background: linear-gradient(135deg, oklch(0.65 0.14 70) 0%, oklch(0.82 0.1 80) 50%, oklch(0.6 0.14 65) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .scroll-hide::-webkit-scrollbar { display: none; }
+  .scroll-hide { scrollbar-width: none; }
+  .arch-mask {
+    -webkit-mask-image: radial-gradient(ellipse 100% 70% at 50% 100%, black 70%, transparent 71%);
+            mask-image: radial-gradient(ellipse 100% 70% at 50% 100%, black 70%, transparent 71%);
+  }
+  .arch-frame {
+    border-radius: 50% 50% 12px 12px / 35% 35% 12px 12px;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee 40s linear infinite;
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-up { animation: fade-up 0.7s ease-out both; }
 }
