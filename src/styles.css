@@ -4,7 +4,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap");
 
 /*
  * Design system definition.
@@ -75,6 +75,7 @@
   --font-serif: "Cormorant Garamond", serif;
   --font-sans: "Poppins", system-ui, sans-serif;
   --font-body: "Lora", serif;
+  --font-logo: "Pinyon Script", cursive;
 }
 
 :root {
@@ -213,4 +214,5 @@
     to { opacity: 1; transform: translateY(0); }
   }
   .animate-fade-up { animation: fade-up 0.7s ease-out both; }
+  .font-logo { font-family: var(--font-logo); }
 }

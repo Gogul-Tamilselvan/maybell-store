@@ -11,7 +11,9 @@ export function Footer() {
     <footer className="bg-[var(--maroon-deep)] text-[var(--ivory)]/85 border-t-4 border-[var(--gold)]">
       <div className="max-w-7xl mx-auto px-4 lg:px-8 py-16 grid lg:grid-cols-5 gap-10">
         <div className="lg:col-span-2">
-          <div className="font-display italic text-4xl text-gold-gradient">Maybell</div>
+          <div className="font-logo text-5xl leading-none">
+            <span className="text-gold-gradient">May</span><span className="text-[var(--ivory)]">bell</span>
+          </div>
           <p className="text-[10px] tracking-[0.4em] text-[var(--gold-soft)] mt-1">CHENNAI · ESTD 2009</p>
           <p className="font-body-elegant italic text-[var(--ivory)]/70 mt-5 max-w-sm leading-relaxed">
             A Tamil Nadu luxury house weaving festive ethnic stories — handcrafted silks, embroidered anarkalis and timeless kanjivarams since 2009.
