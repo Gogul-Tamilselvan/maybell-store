@@ -1,13 +1,15 @@
-import mehendi from "@/assets/collection-mehendi.jpg";
-import sangeet from "@/assets/collection-sangeet.jpg";
-import evening from "@/assets/collection-evening.jpg";
-import wedding from "@/assets/collection-wedding.jpg";
+import { Link } from "@tanstack/react-router";
+
+import mehendi from "@/assets/images/4 cards/14.webp";
+import sangeet from "@/assets/images/4 cards/2.webp";
+import evening from "@/assets/images/4 cards/3.webp";
+import wedding from "@/assets/images/4 cards/4.webp";
 
 const cards = [
-  { title: "Mehendi Perfect Fits", sub: "Sunshine & Henna Days", img: mehendi },
-  { title: "Sangeet Perfect Styles", sub: "For Every Beat & Twirl", img: sangeet },
-  { title: "Elegant & Evening Ready", sub: "Made to Shine Tonight", img: evening },
-  { title: "Wedding Perfect Looks", sub: "Made for the Big Day", img: wedding },
+  { title: "Mehendi Perfect Fits", sub: "Sunshine & Henna Days", img: mehendi, category: "Kurtis" },
+  { title: "Sangeet Perfect Styles", sub: "For Every Beat & Twirl", img: sangeet, category: "Kurta Sets" },
+  { title: "Elegant & Evening Ready", sub: "Made to Shine Tonight", img: evening, category: "Anarkalis" },
+  { title: "Wedding Perfect Looks", sub: "Made for the Big Day", img: wedding, category: "Bridal" },
 ];
 
 export function FestiveCollections() {
@@ -21,7 +23,7 @@ export function FestiveCollections() {
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
           {cards.map((c) => (
-            <a key={c.title} href="#" className="group block">
+            <Link key={c.title} to="/products" search={{ category: c.category }} className="group block">
               <div className="relative overflow-hidden arch-frame border border-[var(--gold)]/40 bg-[var(--maroon)]/5">
                 <img
                   src={c.img}
@@ -38,7 +40,7 @@ export function FestiveCollections() {
                   </div>
                 </div>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

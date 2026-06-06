@@ -1,8 +1,8 @@
-import nightwear from "@/assets/editorial-nightwear.jpg";
-import embroidery from "@/assets/editorial-embroidery.jpg";
-import pastel from "@/assets/editorial-pastel.jpg";
-import indie from "@/assets/editorial-indie.jpg";
-import neutral from "@/assets/editorial-neutral.jpg";
+import nightwear from "@/assets/images/6 cards/1.webp";
+import embroidery from "@/assets/images/4 cards/14.webp";
+import pastel from "@/assets/images/4 cards/2.webp";
+import indie from "@/assets/images/4 cards/3.webp";
+import neutral from "@/assets/images/4 cards/4.webp";
 
 export function EditorialCollage() {
   return (

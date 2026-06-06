@@ -32,6 +32,9 @@ export function ProductGrid() {
     filtered = [...filtered].sort((a, b) => b.reviews - a.reviews);
   }
 
+  // Homepage shows max 8 products
+  filtered = filtered.slice(0, 8);
+
   function openQuickView(p: (typeof products)[0]) {
     setQuickView(p);
     setQvSize("");
@@ -167,9 +170,9 @@ export function ProductGrid() {
         </div>
 
         <div className="text-center mt-12">
-          <a href="#" className="inline-block px-10 py-3 rounded-full border border-[var(--maroon)] text-[var(--maroon)] text-[11px] tracking-[0.25em] uppercase hover:bg-[var(--maroon)] hover:text-[var(--ivory)] transition-all">
+          <Link to="/products" className="inline-block px-10 py-3 rounded-full border border-[var(--maroon)] text-[var(--maroon)] text-[11px] tracking-[0.25em] uppercase hover:bg-[var(--maroon)] hover:text-[var(--ivory)] transition-all">
             View All 1,240+ Styles
-          </a>
+          </Link>
         </div>
       </div>
 

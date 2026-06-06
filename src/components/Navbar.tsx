@@ -3,16 +3,17 @@ import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
+import { Logo } from "@/components/Logo";
 
-const links: { label: string; href: string }[] = [
-  { label: "New Arrivals", href: "/#products" },
-  { label: "Kurtis",       href: "/#products" },
-  { label: "Sarees",       href: "/#products" },
-  { label: "Kurta Sets",   href: "/#products" },
-  { label: "Anarkalis",    href: "/#products" },
-  { label: "Nightwear",    href: "/#products" },
-  { label: "Bridal",       href: "/#collections" },
-  { label: "Plus Size",    href: "/#products" },
+const links: { label: string; to: string }[] = [
+  { label: "New Arrivals", to: "/products" },
+  { label: "Kurtis",       to: "/products" },
+  { label: "Sarees",       to: "/products" },
+  { label: "Kurta Sets",   to: "/products" },
+  { label: "Anarkalis",    to: "/products" },
+  { label: "Nightwear",    to: "/products" },
+  { label: "Bridal",       to: "/products" },
+  { label: "Plus Size",    to: "/products" },
 ];
 
 export function Navbar() {
@@ -49,26 +50,23 @@ export function Navbar() {
 
           <nav className="hidden lg:flex items-center gap-7 text-[12px] uppercase tracking-[0.14em] text-[var(--maroon-deep)]/80 flex-1">
             {links.slice(0, 4).map((l) => (
-              <a key={l.label} href={l.href} className="hover:text-[var(--maroon)] transition-colors relative group">
+              <Link key={l.label} to={l.to} className="hover:text-[var(--maroon)] transition-colors relative group">
                 {l.label}
                 <span className="absolute -bottom-1 left-0 w-0 group-hover:w-full h-[1px] bg-[var(--gold)] transition-all" />
-              </a>
+              </Link>
             ))}
           </nav>
 
           <Link to="/" className="flex-shrink-0 text-center">
-            <div className="font-logo text-4xl lg:text-5xl leading-none tracking-wide">
-              <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
-            </div>
-            <div className="text-[9px] tracking-[0.4em] text-center text-[var(--maroon)]/60 mt-0.5">CHENNAI · ESTD 2009</div>
+            <Logo variant="dark" size="lg" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7 text-[12px] uppercase tracking-[0.14em] text-[var(--maroon-deep)]/80 flex-1 justify-end">
             {links.slice(4).map((l) => (
-              <a key={l.label} href={l.href} className="hover:text-[var(--maroon)] transition-colors relative group">
+              <Link key={l.label} to={l.to} className="hover:text-[var(--maroon)] transition-colors relative group">
                 {l.label}
                 <span className="absolute -bottom-1 left-0 w-0 group-hover:w-full h-[1px] bg-[var(--gold)] transition-all" />
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -81,9 +79,9 @@ export function Navbar() {
               <Search className="w-5 h-5" />
             </button>
 
-            <button aria-label="Wishlist" className="hover:text-[var(--gold)] transition-colors hidden sm:block">
+            <Link to="/products" aria-label="Wishlist" className="hover:text-[var(--gold)] transition-colors hidden sm:block">
               <Heart className="w-5 h-5" />
-            </button>
+            </Link>
 
             {isAuthenticated ? (
               <div className="relative group hidden sm:block">
@@ -124,9 +122,9 @@ export function Navbar() {
         {open && (
           <nav className="lg:hidden mt-4 grid grid-cols-2 gap-3 text-[12px] uppercase tracking-wider text-[var(--maroon-deep)] pt-3 border-t border-[var(--gold)]/20">
             {links.map((l) => (
-              <a key={l.label} href={l.href} className="py-1 hover:text-[var(--maroon)] transition-colors" onClick={() => setOpen(false)}>
+              <Link key={l.label} to={l.to} className="py-1 hover:text-[var(--maroon)] transition-colors" onClick={() => setOpen(false)}>
                 {l.label}
-              </a>
+              </Link>
             ))}
             <div className="col-span-2 pt-2 border-t border-[var(--gold)]/20 flex gap-4">
               {isAuthenticated ? (

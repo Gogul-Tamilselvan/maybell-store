@@ -6,13 +6,11 @@ import { Hero } from "@/components/Hero";
 import { FestiveCollections } from "@/components/FestiveCollections";
 import { RangoliDivider } from "@/components/RangoliDivider";
 import { ShopByCategory } from "@/components/ShopByCategory";
-import { EditorialCollage } from "@/components/EditorialCollage";
 import { ProductGrid } from "@/components/ProductGrid";
 import { Testimonials } from "@/components/Testimonials";
 import { WhyChooseUs } from "@/components/WhyChooseUs";
 import { Newsletter } from "@/components/Newsletter";
 import { InstagramGallery } from "@/components/InstagramGallery";
-import { StoreLocations } from "@/components/StoreLocations";
 import { Footer } from "@/components/Footer";
 import { ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/CartContext";
@@ -40,13 +38,11 @@ function Index() {
       <FestiveCollections />
       <RangoliDivider />
       <ShopByCategory />
-      <EditorialCollage />
       <ProductGrid />
       <Testimonials />
       <WhyChooseUs />
       <Newsletter />
       <InstagramGallery />
-      <StoreLocations />
       <Footer />
 
       {/* Mobile sticky cart */}

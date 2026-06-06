@@ -3,6 +3,7 @@ import { useState } from "react";
 import { ArrowLeft, ChevronDown, ChevronUp } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
+import { Logo } from "@/components/Logo";
 
 export const Route = createFileRoute("/checkout")({
   head: () => ({
@@ -99,11 +100,11 @@ function CheckoutPage() {
             {step === 1 ? "Back to Cart" : "Back to Address"}
           </Link>
           <Link to="/" className="font-logo text-3xl leading-none">
-            <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
+            <Logo variant="dark" size="sm" />
           </Link>
-          <div className="text-xs text-[var(--maroon)]/50 tracking-wider">
+          <span className="text-sm text-[var(--maroon)]/70">
             Secure Checkout 🔒
-          </div>
+          </span>
         </div>
       </div>
 

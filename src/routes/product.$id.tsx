@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Heart, ShoppingBag, Star, ArrowLeft, Truck, RotateCcw, ShieldCheck, ChevronDown, ChevronUp } from "lucide-react";
 import { products, sizes } from "@/data/products";
 import { useCart } from "@/context/CartContext";
+import { Logo } from "@/components/Logo";
 
 export const Route = createFileRoute("/product/$id")({
   head: ({ params }) => {
@@ -90,9 +91,9 @@ function ProductDetailPage() {
             <ArrowLeft className="w-4 h-4" /> Back
           </button>
           <Link to="/" className="font-logo text-3xl leading-none">
-            <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
+            <Logo variant="dark" size="sm" />
           </Link>
-          <Link to="/cart" className="flex items-center gap-2 text-[var(--maroon)]/70 hover:text-[var(--maroon)] text-sm transition-colors">
+          <Link to="/cart" className="flex items-center gap-2 text-sm text-[var(--maroon)]/70 hover:text-[var(--maroon)] transition-colors">
             <ShoppingBag className="w-4 h-4" /> Cart
           </Link>
         </div>

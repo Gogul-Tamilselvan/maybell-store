@@ -2,6 +2,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { Trash2, Plus, Minus, ShoppingBag, ArrowLeft, ArrowRight } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import { useAuth } from "@/context/AuthContext";
+import { Logo } from "@/components/Logo";
 
 export const Route = createFileRoute("/cart")({
   head: () => ({
@@ -35,9 +36,9 @@ function CartPage() {
             <ArrowLeft className="w-4 h-4" /> Continue Shopping
           </Link>
           <Link to="/" className="font-logo text-3xl leading-none">
-            <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
+            <Logo variant="dark" size="sm" />
           </Link>
-          <div className="flex items-center gap-2 text-[var(--maroon-deep)]/70 text-sm">
+          <div className="flex items-center gap-2 text-sm text-[var(--maroon)]/70">
             <ShoppingBag className="w-4 h-4" />
             <span>{items.length} item{items.length !== 1 ? "s" : ""}</span>
           </div>

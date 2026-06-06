@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { CheckCircle2, Package, Truck, Home } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
+import { Logo } from "@/components/Logo";
 
 export const Route = createFileRoute("/order-success")({
   head: () => ({
@@ -28,12 +29,13 @@ function OrderSuccessPage() {
       <div className="bg-[var(--ivory)] border-b border-[var(--gold)]/20">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4 flex justify-center">
           <Link to="/" className="font-logo text-3xl leading-none">
-            <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
+            <Logo variant="dark" size="sm" />
           </Link>
         </div>
       </div>
 
-      <div className="flex-1 flex items-center justify-center px-4 py-16">
+      {/* Main Content */}
+      <div className="flex-1 flex items-center justify-center px-4 py-12">
         <div className="w-full max-w-lg text-center">
           {/* Success icon */}
           <div className="relative inline-flex mb-8">

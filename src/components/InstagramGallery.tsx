@@ -1,10 +1,10 @@
-import g1 from "@/assets/collection-mehendi.jpg";
-import g2 from "@/assets/collection-sangeet.jpg";
-import g3 from "@/assets/collection-evening.jpg";
-import g4 from "@/assets/cat-anarkali.jpg";
-import g5 from "@/assets/cat-saree.jpg";
-import g6 from "@/assets/editorial-pastel.jpg";
-import g7 from "@/assets/editorial-indie.jpg";
+import g1 from "@/assets/images/6 cards/1.webp";
+import g2 from "@/assets/images/6 cards/2.webp";
+import g3 from "@/assets/images/6 cards/3.webp";
+import g4 from "@/assets/images/6 cards/4.webp";
+import g5 from "@/assets/images/6 cards/5.webp";
+import g6 from "@/assets/images/6 cards/6.webp";
+import g7 from "@/assets/images/4 cards/14.webp";
 
 const tiles = [g1, g2, g3, g4, g5, g6, g7];
 

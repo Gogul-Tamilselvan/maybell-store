@@ -2,6 +2,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { Eye, EyeOff, ArrowLeft } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
+import { Logo } from "@/components/Logo";
 
 export const Route = createFileRoute("/login")({
   head: () => ({
@@ -73,8 +74,8 @@ function LoginPage() {
           <ArrowLeft className="w-4 h-4" /> Back to Home
         </Link>
         <Link to="/" className="font-logo text-3xl leading-none">
-          <span className="text-gold-gradient">May</span><span className="text-[var(--maroon)]">bell</span>
-        </Link>
+            <Logo variant="dark" size="sm" />
+          </Link>
         <div className="w-24" />
       </div>
 
