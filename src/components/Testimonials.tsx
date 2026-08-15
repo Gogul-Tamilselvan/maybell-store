@@ -15,7 +15,7 @@ export function Testimonials() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-12">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">Loved by Women Across India</p>
-          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">Ratings & Reviews</h2>
+          <h2 className="font-display text-3xl lg:text-5xl text-[var(--c-heading)]">Ratings & Reviews</h2>
         </div>
         <div className="grid md:grid-cols-3 gap-6">
           {reviews.map((r) => (
@@ -25,12 +25,12 @@ export function Testimonials() {
                   <Star key={i} className="w-4 h-4 fill-[var(--gold)] text-[var(--gold)]" />
                 ))}
               </div>
-              <p className="font-body-elegant italic text-[var(--maroon-deep)] leading-relaxed">"{r.text}"</p>
+              <p className="font-body-elegant italic text-[var(--c-body)] leading-relaxed">"{r.text}"</p>
               <div className="flex items-center gap-3 mt-6 pt-5 border-t border-[var(--gold)]/20">
                 <img src={r.img} alt={r.name} loading="lazy" className="w-12 h-12 rounded-full object-cover border-2 border-[var(--gold)]/40" />
                 <div>
-                  <p className="font-display text-base text-[var(--maroon-deep)]">{r.name}</p>
-                  <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--maroon)]/55">{r.city} · {r.verified}</p>
+                  <p className="font-display text-base text-[var(--c-body)]">{r.name}</p>
+                  <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--c-label)]/55">{r.city} · {r.verified}</p>
                 </div>
               </div>
             </div>

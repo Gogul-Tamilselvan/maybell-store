@@ -18,7 +18,7 @@ export function FestiveCollections() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-10">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">✨ The Festive Edit 🪔</p>
-          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">Get Festive Ready</h2>
+          <h2 className="font-display font-bold text-3xl lg:text-5xl text-[var(--c-heading)]">Get Festive Ready</h2>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
@@ -33,11 +33,7 @@ export function FestiveCollections() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[var(--maroon-deep)]/90 via-[var(--maroon-deep)]/10 to-transparent" />
                 <div className="absolute bottom-0 inset-x-0 p-4 lg:p-6 text-[var(--ivory)] text-center">
-                  <h3 className="font-display text-lg lg:text-2xl leading-tight">{c.title}</h3>
-                  <p className="font-serif-elegant italic text-[var(--gold-soft)] text-sm mt-1">{c.sub}</p>
-                  <div className="mt-3 inline-block text-[10px] tracking-[0.25em] uppercase border-b border-[var(--gold)]/60 pb-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                    Shop Edit →
-                  </div>
+                  <h3 className="font-display font-bold text-base lg:text-lg leading-tight">{c.title}</h3>
                 </div>
               </div>
             </Link>

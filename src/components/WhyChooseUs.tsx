@@ -15,16 +15,16 @@ export function WhyChooseUs() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-12">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">The Maybell Promise</p>
-          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">Why Maybell?</h2>
+          <h2 className="font-display text-3xl lg:text-5xl text-[var(--c-heading)]">Why Maybell?</h2>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-6 gap-4">
           {features.map((f) => (
             <div key={f.title} className="text-center p-6 border border-[var(--gold)]/20 hover:border-[var(--gold)] hover:shadow-[0_20px_50px_-30px_rgba(120,30,40,0.4)] hover:-translate-y-1 transition-all bg-[var(--ivory)]">
               <div className="w-14 h-14 mx-auto rounded-full grid place-items-center bg-[var(--maroon)]/5 border border-[var(--gold)]/30">
-                <f.icon className="w-6 h-6 text-[var(--maroon)]" />
+                <f.icon className="w-6 h-6 text-[var(--c-body)]" />
               </div>
-              <h3 className="font-display text-base text-[var(--maroon-deep)] mt-4">{f.title}</h3>
-              <p className="text-xs text-[var(--maroon)]/60 mt-1.5 leading-relaxed">{f.sub}</p>
+              <h3 className="font-display text-base text-[var(--c-heading)] mt-4">{f.title}</h3>
+              <p className="text-xs text-[var(--c-body)]/60 mt-1.5 leading-relaxed">{f.sub}</p>
             </div>
           ))}
         </div>

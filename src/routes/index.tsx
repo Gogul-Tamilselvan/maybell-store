@@ -1,16 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { Navbar } from "@/components/Navbar";
-import { CategoryIcons } from "@/components/CategoryIcons";
 import { Hero } from "@/components/Hero";
 import { FestiveCollections } from "@/components/FestiveCollections";
 import { RangoliDivider } from "@/components/RangoliDivider";
 import { ShopByCategory } from "@/components/ShopByCategory";
 import { ProductGrid } from "@/components/ProductGrid";
-import { Testimonials } from "@/components/Testimonials";
-import { WhyChooseUs } from "@/components/WhyChooseUs";
-import { Newsletter } from "@/components/Newsletter";
-import { InstagramGallery } from "@/components/InstagramGallery";
+import { OfferBanner } from "@/components/OfferBanner";
+import { GallerySection } from "@/components/GallerySection";
+import { CtaSection } from "@/components/CtaSection";
 import { Footer } from "@/components/Footer";
 import { ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/CartContext";
@@ -30,26 +28,24 @@ export const Route = createFileRoute("/")({
 function Index() {
   const { cartCount } = useCart();
   return (
-    <main className="min-h-screen bg-[var(--ivory)] text-[var(--maroon-deep)]">
+    <main className="min-h-screen bg-[var(--ivory)] text-[var(--c-body)]">
       <AnnouncementBar />
       <Navbar />
-      <CategoryIcons />
       <Hero />
       <FestiveCollections />
       <RangoliDivider />
       <ShopByCategory />
       <ProductGrid />
-      <Testimonials />
-      <WhyChooseUs />
-      <Newsletter />
-      <InstagramGallery />
+      <OfferBanner />
+      <GallerySection />
+      <CtaSection />
       <Footer />
 
       {/* Mobile sticky cart */}
       <Link to="/cart" aria-label="Cart" className="lg:hidden fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-[var(--maroon)] text-[var(--ivory)] grid place-items-center shadow-2xl hover:bg-[var(--maroon-deep)]">
         <ShoppingBag className="w-5 h-5" />
         {cartCount > 0 && (
-          <span className="absolute -top-1 -right-1 bg-[var(--gold)] text-[var(--maroon-deep)] text-[10px] rounded-full w-5 h-5 grid place-items-center font-semibold">
+          <span className="absolute -top-1 -right-1 bg-[var(--gold)] text-[var(--c-body)] text-[10px] rounded-full w-5 h-5 grid place-items-center font-semibold">
             {cartCount > 9 ? "9+" : cartCount}
           </span>
         )}

@@ -1,7 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
-@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap");
 
 @custom-variant dark (&:is(.dark *));
 
@@ -70,29 +73,35 @@
   --color-magenta: var(--magenta);
   --color-peacock: var(--peacock);
   --color-purple-royal: var(--purple-royal);
-  --font-display: "Cinzel", serif;
-  --font-serif: "Cinzel", serif;
-  --font-sans: "Outfit", system-ui, sans-serif;
-  --font-body: "Crimson Text", serif;
-  --font-logo: "Great Vibes", cursive;
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-logo: "Satoshi", sans-serif;
 }
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(0.984 0.012 80);
-  --foreground: oklch(0.22 0.04 30);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.22 0.04 30);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.04 30);
-  --primary: oklch(0.36 0.13 18);
-  --primary-foreground: oklch(0.98 0.012 80);
-  --secondary: oklch(0.95 0.03 75);
-  --secondary-foreground: oklch(0.3 0.08 25);
+  --background: #F7F0E6;
+  --foreground: #4A3428;
+  --card: #FFF9F1;
+  --card-foreground: #24120C;
+  --popover: #FFF9F1;
+  --popover-foreground: #24120C;
+  --primary: #4A1F12;
+  --primary-foreground: #FFF9F1;
+  --secondary: #C89B4A;
+  --secondary-foreground: #24120C;
   --muted: oklch(0.94 0.02 75);
   --muted-foreground: oklch(0.45 0.04 35);
-  --accent: oklch(0.75 0.10 35);
-  --accent-foreground: oklch(0.22 0.04 30);
+  --accent: #7A1830;
+  --accent-foreground: #FFF9F1;
+  --c-heading: #5A0B1A;
+  --c-body: #4A3428;
+  --c-product: #3A2118;
+  --c-nav: #5A0B1A;
+  --c-price: #7A1025;
+  --c-label: #9A5B52;
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.88 0.025 75);

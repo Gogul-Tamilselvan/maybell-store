@@ -14,7 +14,7 @@ export function StoreLocations() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-12">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">Visit Our Boutiques</p>
-          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">Find a Maybell Store</h2>
+          <h2 className="font-display text-3xl lg:text-5xl text-[var(--c-heading)]">Find a Maybell Store</h2>
         </div>
         <div className="grid md:grid-cols-3 gap-6">
           {stores.map((s) => (
@@ -23,10 +23,10 @@ export function StoreLocations() {
                 <img src={s.img} alt={s.name} loading="lazy" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
               </div>
               <div className="p-6 text-center">
-                <h3 className="font-display text-xl text-[var(--maroon-deep)]">{s.name}</h3>
-                <p className="text-sm text-[var(--maroon)]/70 leading-relaxed mt-3 font-body-elegant">{s.addr}</p>
-                <p className="text-sm text-[var(--maroon)] mt-3 font-medium">📞 {s.phone}</p>
-                <a href="#" className="inline-block mt-4 text-[10px] tracking-[0.3em] uppercase border-b border-[var(--gold)] pb-1 text-[var(--maroon)] hover:text-[var(--gold)]">
+                <h3 className="font-display text-xl text-[var(--c-heading)]">{s.name}</h3>
+                <p className="text-sm text-[var(--c-body)]/70 leading-relaxed mt-3 font-body-elegant">{s.addr}</p>
+                <p className="text-sm text-[var(--c-body)] mt-3 font-medium">📞 {s.phone}</p>
+                <a href="#" className="inline-block mt-4 text-[10px] tracking-[0.3em] uppercase border-b border-[var(--gold)] pb-1 text-[var(--c-label)] hover:text-[var(--gold)]">
                   Find the Store →
                 </a>
               </div>

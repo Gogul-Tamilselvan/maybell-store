@@ -14,7 +14,7 @@ export function InstagramGallery() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="text-center mb-10">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">Follow Our Story</p>
-          <h2 className="font-display text-3xl lg:text-5xl text-[var(--maroon-deep)]">@maybell_india</h2>
+          <h2 className="font-display text-3xl lg:text-5xl text-[var(--c-heading)]">@maybell_india</h2>
         </div>
         <div className="flex gap-3 lg:gap-4 overflow-x-auto scroll-hide pb-3">
           {tiles.map((t, i) => (

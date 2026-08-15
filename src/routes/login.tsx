@@ -70,7 +70,7 @@ function LoginPage() {
     <div className="min-h-screen bg-[var(--cream)] flex flex-col">
       {/* Top bar */}
       <div className="bg-[var(--ivory)] border-b border-[var(--gold)]/20 px-4 py-4 flex items-center justify-between max-w-7xl mx-auto w-full">
-        <Link to="/" className="flex items-center gap-2 text-[var(--maroon)]/70 hover:text-[var(--maroon)] text-sm transition-colors">
+        <Link to="/" className="flex items-center gap-2 text-[var(--c-body)]/70 hover:text-[var(--c-body)] text-sm transition-colors">
           <ArrowLeft className="w-4 h-4" /> Back to Home
         </Link>
         <Link to="/" className="font-logo text-3xl leading-none">
@@ -83,10 +83,10 @@ function LoginPage() {
         <div className="w-full max-w-md">
           <div className="text-center mb-8">
             <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-2">Welcome</p>
-            <h1 className="font-display text-4xl text-[var(--maroon-deep)]">
+            <h1 className="font-display text-4xl text-[var(--c-heading)]">
               {tab === "login" ? "Sign In" : "Create Account"}
             </h1>
-            <p className="font-serif-elegant italic text-[var(--maroon)]/60 mt-2 text-sm">
+            <p className="font-serif-elegant italic text-[var(--c-body)]/60 mt-2 text-sm">
               {tab === "login"
                 ? "Access your Maybell account"
                 : "Join the Maybell family today"}
@@ -100,7 +100,7 @@ function LoginPage() {
               className={`flex-1 py-3 text-[11px] tracking-[0.2em] uppercase transition-all ${
                 tab === "login"
                   ? "bg-[var(--maroon)] text-[var(--ivory)]"
-                  : "text-[var(--maroon-deep)]/70 hover:text-[var(--maroon)]"
+                  : "text-[var(--c-label)]/70 hover:text-[var(--c-label)]"
               }`}
             >
               Sign In
@@ -110,7 +110,7 @@ function LoginPage() {
               className={`flex-1 py-3 text-[11px] tracking-[0.2em] uppercase transition-all ${
                 tab === "signup"
                   ? "bg-[var(--maroon)] text-[var(--ivory)]"
-                  : "text-[var(--maroon-deep)]/70 hover:text-[var(--maroon)]"
+                  : "text-[var(--c-label)]/70 hover:text-[var(--c-label)]"
               }`}
             >
               Register
@@ -127,7 +127,7 @@ function LoginPage() {
             {tab === "login" ? (
               <form onSubmit={handleLogin} className="space-y-5">
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Email Address
                   </label>
                   <input
@@ -136,11 +136,11 @@ function LoginPage() {
                     value={loginEmail}
                     onChange={(e) => setLoginEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Password
                   </label>
                   <div className="relative">
@@ -150,19 +150,19 @@ function LoginPage() {
                       value={loginPassword}
                       onChange={(e) => setLoginPassword(e.target.value)}
                       placeholder="••••••••"
-                      className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 pr-10 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                      className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 pr-10 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                     />
                     <button
                       type="button"
                       onClick={() => setShowPass(!showPass)}
-                      className="absolute right-0 top-3 text-[var(--maroon)]/50 hover:text-[var(--maroon)]"
+                      className="absolute right-0 top-3 text-[var(--c-body)]/50 hover:text-[var(--c-body)]"
                     >
                       {showPass ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
                   </div>
                 </div>
                 <div className="flex justify-end">
-                  <button type="button" className="text-xs text-[var(--maroon)]/60 hover:text-[var(--maroon)] underline underline-offset-2">
+                  <button type="button" className="text-xs text-[var(--c-body)]/60 hover:text-[var(--c-body)] underline underline-offset-2">
                     Forgot password?
                   </button>
                 </div>
@@ -173,14 +173,14 @@ function LoginPage() {
                 >
                   {loading ? "Signing in…" : "Sign In"}
                 </button>
-                <p className="text-center text-xs text-[var(--maroon)]/50 mt-2">
+                <p className="text-center text-xs text-[var(--c-body)]/50 mt-2">
                   Demo: shreya@example.com / password123
                 </p>
               </form>
             ) : (
               <form onSubmit={handleSignup} className="space-y-5">
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Full Name
                   </label>
                   <input
@@ -189,11 +189,11 @@ function LoginPage() {
                     value={signupName}
                     onChange={(e) => setSignupName(e.target.value)}
                     placeholder="Your full name"
-                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Email Address
                   </label>
                   <input
@@ -202,11 +202,11 @@ function LoginPage() {
                     value={signupEmail}
                     onChange={(e) => setSignupEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Phone Number
                   </label>
                   <input
@@ -215,11 +215,11 @@ function LoginPage() {
                     value={signupPhone}
                     onChange={(e) => setSignupPhone(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Password
                   </label>
                   <div className="relative">
@@ -229,19 +229,19 @@ function LoginPage() {
                       value={signupPassword}
                       onChange={(e) => setSignupPassword(e.target.value)}
                       placeholder="Min. 6 characters"
-                      className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 pr-10 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                      className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 pr-10 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                     />
                     <button
                       type="button"
                       onClick={() => setShowPass(!showPass)}
-                      className="absolute right-0 top-3 text-[var(--maroon)]/50 hover:text-[var(--maroon)]"
+                      className="absolute right-0 top-3 text-[var(--c-body)]/50 hover:text-[var(--c-body)]"
                     >
                       {showPass ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                     </button>
                   </div>
                 </div>
                 <div>
-                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-2">
+                  <label className="block text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-2">
                     Confirm Password
                   </label>
                   <input
@@ -250,7 +250,7 @@ function LoginPage() {
                     value={signupConfirm}
                     onChange={(e) => setSignupConfirm(e.target.value)}
                     placeholder="Re-enter password"
-                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 transition-colors"
+                    className="w-full border-b border-[var(--gold)]/40 bg-transparent py-3 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 transition-colors"
                   />
                 </div>
                 <button
@@ -264,11 +264,11 @@ function LoginPage() {
             )}
           </div>
 
-          <p className="text-center text-xs text-[var(--maroon)]/50 mt-6">
+          <p className="text-center text-xs text-[var(--c-body)]/50 mt-6">
             By continuing, you agree to Maybell's{" "}
-            <a href="#" className="underline hover:text-[var(--maroon)]">Terms of Service</a>{" "}
+            <a href="#" className="underline hover:text-[var(--c-body)]">Terms of Service</a>{" "}
             and{" "}
-            <a href="#" className="underline hover:text-[var(--maroon)]">Privacy Policy</a>.
+            <a href="#" className="underline hover:text-[var(--c-body)]">Privacy Policy</a>.
           </p>
         </div>
       </div>

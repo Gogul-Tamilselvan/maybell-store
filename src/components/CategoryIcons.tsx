@@ -32,7 +32,7 @@ export function CategoryIcons() {
                   <img src={c.img} alt={c.name} className="w-full h-full object-cover rounded-full group-hover:scale-110 transition-transform duration-500" loading="lazy" />
                 </div>
               </div>
-              <span className="text-[10px] tracking-[0.18em] uppercase text-[var(--maroon-deep)]/80 group-hover:text-[var(--maroon)]">{c.name}</span>
+              <span className="text-[10px] tracking-[0.18em] uppercase text-[var(--c-label)]/80 group-hover:text-[var(--c-label)]">{c.name}</span>
             </Link>
           ))}
         </div>

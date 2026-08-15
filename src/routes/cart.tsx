@@ -32,13 +32,13 @@ function CartPage() {
       {/* Header */}
       <div className="bg-[var(--ivory)] border-b border-[var(--gold)]/20 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 lg:px-8 py-4 flex items-center justify-between">
-          <Link to="/" className="flex items-center gap-2 text-[var(--maroon)]/70 hover:text-[var(--maroon)] text-sm transition-colors">
+          <Link to="/" className="flex items-center gap-2 text-[var(--c-body)]/70 hover:text-[var(--c-body)] text-sm transition-colors">
             <ArrowLeft className="w-4 h-4" /> Continue Shopping
           </Link>
           <Link to="/" className="font-logo text-3xl leading-none">
             <Logo variant="dark" size="sm" />
           </Link>
-          <div className="flex items-center gap-2 text-sm text-[var(--maroon)]/70">
+          <div className="flex items-center gap-2 text-sm text-[var(--c-body)]/70">
             <ShoppingBag className="w-4 h-4" />
             <span>{items.length} item{items.length !== 1 ? "s" : ""}</span>
           </div>
@@ -48,14 +48,14 @@ function CartPage() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8 py-10">
         <div className="mb-8">
           <p className="text-[var(--gold)] tracking-[0.3em] text-xs uppercase mb-1">Review</p>
-          <h1 className="font-display text-4xl text-[var(--maroon-deep)]">Your Cart</h1>
+          <h1 className="font-display text-4xl text-[var(--c-heading)]">Your Cart</h1>
         </div>
 
         {items.length === 0 ? (
           <div className="text-center py-24">
-            <ShoppingBag className="w-16 h-16 text-[var(--maroon)]/20 mx-auto mb-4" />
-            <h2 className="font-display text-2xl text-[var(--maroon-deep)] mb-2">Your cart is empty</h2>
-            <p className="text-[var(--maroon)]/60 mb-8 font-serif-elegant italic">
+            <ShoppingBag className="w-16 h-16 text-[var(--c-body)]/20 mx-auto mb-4" />
+            <h2 className="font-display text-2xl text-[var(--c-heading)] mb-2">Your cart is empty</h2>
+            <p className="text-[var(--c-body)]/60 mb-8 font-serif-elegant italic">
               Discover our festive collection and add something beautiful.
             </p>
             <Link
@@ -84,27 +84,27 @@ function CartPage() {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--maroon)]/55">
+                        <p className="text-[10px] tracking-[0.2em] uppercase text-[var(--c-label)]/55">
                           {item.product.category}
                         </p>
                         <Link to={`/product/${item.product.id}`}>
-                          <h3 className="font-display text-lg text-[var(--maroon-deep)] mt-0.5 hover:text-[var(--maroon)] transition-colors">
+                          <h3 className="font-display text-lg text-[var(--c-heading)] mt-0.5 hover:text-[var(--c-heading)] transition-colors">
                             {item.product.name}
                           </h3>
                         </Link>
                       </div>
                       <button
                         onClick={() => removeFromCart(item.product.id, item.size, item.color)}
-                        className="text-[var(--maroon)]/40 hover:text-[var(--maroon)] transition-colors flex-shrink-0"
+                        className="text-[var(--c-body)]/40 hover:text-[var(--c-body)] transition-colors flex-shrink-0"
                         aria-label="Remove item"
                       >
                         <Trash2 className="w-4 h-4" />
                       </button>
                     </div>
 
-                    <div className="flex flex-wrap gap-4 mt-3 text-xs text-[var(--maroon-deep)]/70">
+                    <div className="flex flex-wrap gap-4 mt-3 text-xs text-[var(--c-body)]/70">
                       <span>
-                        Size: <span className="font-medium text-[var(--maroon-deep)]">{item.size}</span>
+                        Size: <span className="font-medium text-[var(--c-body)]">{item.size}</span>
                       </span>
                       <span className="flex items-center gap-1.5">
                         Color:{" "}
@@ -121,30 +121,30 @@ function CartPage() {
                           onClick={() =>
                             updateQuantity(item.product.id, item.size, item.color, item.quantity - 1)
                           }
-                          className="w-8 h-8 flex items-center justify-center text-[var(--maroon)] hover:bg-[var(--cream)] transition-colors"
+                          className="w-8 h-8 flex items-center justify-center text-[var(--c-body)] hover:bg-[var(--cream)] transition-colors"
                         >
                           <Minus className="w-3 h-3" />
                         </button>
-                        <span className="w-10 text-center text-sm font-medium text-[var(--maroon-deep)]">
+                        <span className="w-10 text-center text-sm font-medium text-[var(--c-body)]">
                           {item.quantity}
                         </span>
                         <button
                           onClick={() =>
                             updateQuantity(item.product.id, item.size, item.color, item.quantity + 1)
                           }
-                          className="w-8 h-8 flex items-center justify-center text-[var(--maroon)] hover:bg-[var(--cream)] transition-colors"
+                          className="w-8 h-8 flex items-center justify-center text-[var(--c-body)] hover:bg-[var(--cream)] transition-colors"
                         >
                           <Plus className="w-3 h-3" />
                         </button>
                       </div>
                       <div className="text-right">
-                        <p className="font-display text-xl text-[var(--maroon)]">
+                        <p className="font-display text-xl text-[var(--c-body)]">
                           ₹{(
                             parseInt(item.product.price.replace(/[₹,]/g, ""), 10) * item.quantity
                           ).toLocaleString("en-IN")}
                         </p>
                         {item.quantity > 1 && (
-                          <p className="text-xs text-[var(--maroon)]/50">
+                          <p className="text-xs text-[var(--c-body)]/50">
                             {item.product.price} each
                           </p>
                         )}
@@ -156,15 +156,15 @@ function CartPage() {
 
               {/* Promo code */}
               <div className="bg-[var(--ivory)] border border-[var(--gold)]/20 p-5">
-                <p className="text-[10px] tracking-[0.25em] uppercase text-[var(--maroon-deep)]/70 mb-3">
+                <p className="text-[10px] tracking-[0.25em] uppercase text-[var(--c-label)]/70 mb-3">
                   Promo Code
                 </p>
                 <div className="flex gap-3">
                   <input
                     placeholder="Enter code (e.g. MAY30)"
-                    className="flex-1 border-b border-[var(--gold)]/40 bg-transparent py-2 focus:outline-none focus:border-[var(--maroon)] text-[var(--maroon-deep)] placeholder:text-[var(--maroon)]/30 text-sm"
+                    className="flex-1 border-b border-[var(--gold)]/40 bg-transparent py-2 focus:outline-none focus:border-[var(--maroon)] text-[var(--c-body)] placeholder:text-[var(--c-body)]/30 text-sm"
                   />
-                  <button className="px-5 py-2 border border-[var(--maroon)] text-[var(--maroon)] text-[11px] tracking-[0.2em] uppercase hover:bg-[var(--maroon)] hover:text-[var(--ivory)] transition-all">
+                  <button className="px-5 py-2 border border-[var(--maroon)] text-[var(--c-body)] text-[11px] tracking-[0.2em] uppercase hover:bg-[var(--maroon)] hover:text-[var(--ivory)] transition-all">
                     Apply
                   </button>
                 </div>
@@ -174,26 +174,26 @@ function CartPage() {
             {/* Order summary */}
             <div className="lg:col-span-1">
               <div className="bg-[var(--ivory)] border border-[var(--gold)]/20 p-6 sticky top-24">
-                <h2 className="font-display text-xl text-[var(--maroon-deep)] mb-6 pb-4 border-b border-[var(--gold)]/20">
+                <h2 className="font-display text-xl text-[var(--c-heading)] mb-6 pb-4 border-b border-[var(--gold)]/20">
                   Order Summary
                 </h2>
                 <div className="space-y-3 text-sm">
-                  <div className="flex justify-between text-[var(--maroon-deep)]/80">
+                  <div className="flex justify-between text-[var(--c-body)]/80">
                     <span>Subtotal ({items.reduce((s, i) => s + i.quantity, 0)} items)</span>
                     <span>₹{cartTotal.toLocaleString("en-IN")}</span>
                   </div>
-                  <div className="flex justify-between text-[var(--maroon-deep)]/80">
+                  <div className="flex justify-between text-[var(--c-body)]/80">
                     <span>Shipping</span>
                     <span className={shipping === 0 ? "text-green-600 font-medium" : ""}>
                       {shipping === 0 ? "FREE" : `₹${shipping}`}
                     </span>
                   </div>
                   {shipping > 0 && (
-                    <p className="text-xs text-[var(--maroon)]/50">
+                    <p className="text-xs text-[var(--c-body)]/50">
                       Add ₹{(999 - cartTotal).toLocaleString("en-IN")} more for free shipping
                     </p>
                   )}
-                  <div className="border-t border-[var(--gold)]/20 pt-3 flex justify-between font-display text-xl text-[var(--maroon-deep)]">
+                  <div className="border-t border-[var(--gold)]/20 pt-3 flex justify-between font-display text-xl text-[var(--c-body)]">
                     <span>Total</span>
                     <span>₹{grandTotal.toLocaleString("en-IN")}</span>
                   </div>
@@ -206,12 +206,12 @@ function CartPage() {
                   Proceed to Checkout <ArrowRight className="w-4 h-4" />
                 </button>
 
-                <div className="mt-4 space-y-2 text-xs text-[var(--maroon)]/60 text-center">
+                <div className="mt-4 space-y-2 text-xs text-[var(--c-body)]/60 text-center">
                   <p>✦ Secure Checkout · SSL Encrypted</p>
                   <p>✦ COD Available · 7-Day Returns</p>
                 </div>
 
-                <div className="mt-4 pt-4 border-t border-[var(--gold)]/20 flex justify-center gap-3 text-[10px] text-[var(--maroon)]/50 tracking-wider">
+                <div className="mt-4 pt-4 border-t border-[var(--gold)]/20 flex justify-center gap-3 text-[10px] text-[var(--c-body)]/50 tracking-wider">
                   <span>VISA</span><span>•</span><span>MasterCard</span><span>•</span>
                   <span>UPI</span><span>•</span><span>COD</span>
                 </div>

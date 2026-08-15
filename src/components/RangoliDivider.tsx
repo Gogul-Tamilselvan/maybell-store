@@ -9,16 +9,16 @@ export function RangoliDivider() {
         }}
       />
       <div className="relative max-w-5xl mx-auto px-6 flex items-center justify-center gap-6">
-        <svg className="flex-1 h-6 text-[var(--gold)]" viewBox="0 0 400 24" fill="none">
+        <svg className="hidden md:block flex-1 h-6 text-[var(--gold)]" viewBox="0 0 400 24" fill="none">
           <path d="M0 12 L160 12 M200 12 L400 12" stroke="currentColor" strokeWidth="0.5" />
           <circle cx="180" cy="12" r="4" stroke="currentColor" strokeWidth="0.8" fill="none" />
           <circle cx="180" cy="12" r="1.5" fill="currentColor" />
           <path d="M170 12 Q175 4 180 12 Q185 20 190 12" stroke="currentColor" strokeWidth="0.5" fill="none" />
         </svg>
-        <span className="font-serif-elegant italic text-[var(--gold-soft)] text-sm tracking-[0.3em] uppercase whitespace-nowrap">
-          ✦ Woven in Tradition ✦
+        <span className="font-serif-elegant font-bold text-[var(--gold-soft)] text-sm tracking-[0.3em] uppercase whitespace-nowrap">
+          ✦ Women in Tradition ✦
         </span>
-        <svg className="flex-1 h-6 text-[var(--gold)]" viewBox="0 0 400 24" fill="none">
+        <svg className="hidden md:block flex-1 h-6 text-[var(--gold)]" viewBox="0 0 400 24" fill="none">
           <path d="M0 12 L200 12 M240 12 L400 12" stroke="currentColor" strokeWidth="0.5" />
           <circle cx="220" cy="12" r="4" stroke="currentColor" strokeWidth="0.8" fill="none" />
           <circle cx="220" cy="12" r="1.5" fill="currentColor" />
